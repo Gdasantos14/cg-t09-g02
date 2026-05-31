@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <title>Project</title>    
+    <link rel="icon" href="data:,">
+
+<style>
+body, html {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+}
+
+canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.game-ui-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    z-index: 100;
+    text-align: center;
+}
+
+.game-ui-overlay h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.game-ui-overlay p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #ddd;
+}
+
+.ui-button {
+    padding: 15px 40px;
+    font-size: 24px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.ui-button:hover {
+    background-color: #45a049;
+}
+
+.hidden {
+    display: none !important;
+}
+
+</style>
+</head>
+<body>
+
+<div id="start-screen" class="game-ui-overlay">
+    <h1>Super Realistic Wagon Game Survival Amazing</h1>
+    <p>Drive the wagon, collect hay bales, and don't hit the obstacles on the way!</p>
+    <button id="start-btn" class="ui-button">Start Game</button>
+</div>
+
+<div id="game-over-screen" class="game-ui-overlay hidden">
+    <h1 style="color: #ff4c4c">Game Over</h1>
+    <p>Your wagon got so sick it died.</p>
+    <h2 id="final-score-display" style="margin-bottom: 30px; font-size: 32px;">Score: 0</h2>
+    <button id="restart-btn" class="ui-button">Try Again</button>
+</div>
+
+<script type="module" src="main.js"></script>
+
+</body>
+</html>
